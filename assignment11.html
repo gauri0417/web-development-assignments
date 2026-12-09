@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en"> <!-- language declared for screen readers -->
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Assignment 11 - Accessibility</title>
+  <style>
+    .skip-link { position: absolute; left: -999px; background: #000; color: #fff; padding: 8px; }
+    .skip-link:focus { left: 10px; top: 10px; }   /* visible when tabbed to */
+    nav a { margin-right: 12px; }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header>
+    <nav aria-label="Main navigation">
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <h1>Accessible Web Page</h1>
+    <p>Press the Tab key once to see the "Skip to main content" link.</p>
+
+    <img src="images/campus.svg" alt="Red brick college building with a sunny sky" width="300">
+
+    <form aria-label="Search form">
+      <label for="q">Search:</label>
+      <input type="search" id="q" name="q">
+      <button type="submit" aria-label="Submit search">Go</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Accessible Site</p>
+  </footer>
+</body>
+</html>
