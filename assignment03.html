@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Assignment 3 - Block and Inline Elements</title>
+  <style>
+    /* Borders make the box of each element visible */
+    div, p, h2 { border: 2px solid blue; margin: 8px 0; padding: 4px; }
+    span, strong, a, em { border: 2px solid red; }
+  </style>
+</head>
+<body>
+  <h2>Block elements (blue border) take the full width</h2>
+  <div>This is a div. It starts on a new line and stretches across the page.</div>
+  <p>This is a paragraph. It is also a block element.</p>
+
+  <h2>Inline elements (red border) take only the space they need</h2>
+  <p>
+    This sentence has a <span>span</span>, a <strong>strong text</strong>,
+    an <em>emphasised word</em> and a <a href="#">link</a> all on the same line.
+  </p>
+
+  <h2>Block inside block</h2>
+  <div>
+    Outer div
+    <div>Inner div (new line)</div>
+    <p>Paragraph inside the div</p>
+  </div>
+</body>
+</html>
