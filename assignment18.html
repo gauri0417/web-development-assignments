@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Admission Page</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #f4f6f8; }
+    .skip-link { position: absolute; left: -999px; background: #000; color: #fff; padding: 8px; }
+    .skip-link:focus { left: 10px; top: 10px; }
+    header { background: #2c3e50; color: #fff; padding: 12px 20px; }
+    nav ul { list-style: none; margin: 0; padding: 0; display: flex; background: #34495e; }
+    nav a { display: block; padding: 12px 20px; color: #fff; text-decoration: none; }
+    nav a:hover, nav a:focus { background: #1abc9c; }
+    main { max-width: 800px; margin: 20px auto; padding: 0 15px; }
+    section { background: #fff; padding: 15px 20px; margin-bottom: 20px; border-radius: 6px; }
+    .table-wrapper { overflow-x: auto; }
+    table { border-collapse: collapse; width: 100%; min-width: 450px; }
+    th, td { border: 1px solid #999; padding: 8px; text-align: center; }
+    thead { background: #2c3e50; color: #fff; }
+    label { display: block; margin-top: 10px; }
+    input[type=text], input[type=email], input[type=password], input[type=number], select, textarea { width: 100%; max-width: 350px; padding: 5px; }
+    fieldset { margin-top: 12px; }
+    footer { background: #2c3e50; color: #fff; text-align: center; padding: 10px; }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#admission-form">Skip to admission form</a>
+
+  <header>
+    <h1>Sunrise College of Arts and Science</h1>
+    <p>Admissions 2026</p>
+  </header>
+
+  <nav aria-label="Main navigation">
+    <ul>
+      <li><a href="#courses">Courses</a></li>
+      <li><a href="#admission-form">Apply</a></li>
+      <li><a href="mailto:admissions@example.com">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section id="courses" aria-labelledby="courses-heading">
+      <h2 id="courses-heading">Courses and Fees</h2>
+      <div class="table-wrapper">
+        <table>
+          <caption>Available Courses</caption>
+          <thead>
+            <tr><th>Course</th><th>Duration</th><th>Seats</th><th>Fees (&#8377;/year)</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>B.Sc Computer Science</td><td>3 years</td><td>60</td><td>35,000</td></tr>
+            <tr><td>B.Com</td><td>3 years</td><td>80</td><td>25,000</td></tr>
+            <tr><td>BA English</td><td>3 years</td><td>50</td><td>20,000</td></tr>
+          </tbody>
+          <tfoot>
+            <tr><td colspan="2">Total Seats</td><td>190</td><td>-</td></tr>
+          </tfoot>
+        </table>
+      </div>
+    </section>
+
+    <section id="admission-form" aria-labelledby="form-heading">
+      <h2 id="form-heading">Admission Form</h2>
+      <form method="post" action="submit.php">
+        <fieldset>
+          <legend>Student Details</legend>
+
+          <label for="name">Full Name:</label>
+          <input type="text" id="name" name="name" required>
+
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" required>
+
+          <label for="mobile">Mobile (10 digits):</label>
+          <input type="text" id="mobile" name="mobile" pattern="[0-9]{10}" title="Enter exactly 10 digits" required>
+
+          <label for="age">Age (17 to 30):</label>
+          <input type="number" id="age" name="age" min="17" max="30" required>
+
+          <label for="pwd">Password (minimum 6 characters):</label>
+          <input type="password" id="pwd" name="pwd" minlength="6" required>
+        </fieldset>
+
+        <fieldset>
+          <legend>Gender</legend>
+          <input type="radio" id="f" name="gender" value="female" required><label for="f" style="display:inline">Female</label>
+          <input type="radio" id="m" name="gender" value="male"><label for="m" style="display:inline">Male</label>
+          <input type="radio" id="o" name="gender" value="other"><label for="o" style="display:inline">Other</label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Course Details</legend>
+          <label for="course">Course:</label>
+          <select id="course" name="course" required>
+            <option value="">-- Select --</option>
+            <option>B.Sc Computer Science</option>
+            <option>B.Com</option>
+            <option>BA English</option>
+          </select>
+
+          <label for="remarks">Remarks:</label>
+          <textarea id="remarks" name="remarks" rows="4"></textarea>
+        </fieldset>
+
+        <p>
+          <button type="submit">Submit Application</button>
+          <button type="reset">Reset</button>
+        </p>
+      </form>
+    </section>
+  </main>
+
+  <footer><p>&copy; 2026 Sunrise College. All rights reserved.</p></footer>
+</body>
+</html>
