@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Assignment 14 - Nested and Responsive Tables</title>
+  <style>
+    table { border-collapse: collapse; }
+    th, td { border: 1px solid #333; padding: 8px; }
+    th { background: #ddd; }
+    /* Responsive: the wrapper scrolls sideways on small screens */
+    .table-wrapper { overflow-x: auto; border: 2px dashed #888; }
+    .table-wrapper table { min-width: 700px; width: 100%; }
+  </style>
+</head>
+<body>
+  <h2>Nested Table (table inside a cell)</h2>
+  <table>
+    <tr><th>Department</th><th>Students</th></tr>
+    <tr>
+      <td>Computer Science</td>
+      <td>
+        <table>
+          <tr><th>Year</th><th>Count</th></tr>
+          <tr><td>1st</td><td>60</td></tr>
+          <tr><td>2nd</td><td>55</td></tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+
+  <h2>Responsive Table (resize the window to see the scroll bar)</h2>
+  <div class="table-wrapper">
+    <table>
+      <tr>
+        <th>ID</th><th>Name</th><th>Course</th><th>City</th><th>Email</th><th>Phone</th><th>Fees</th>
+      </tr>
+      <tr>
+        <td>101</td><td>Asha</td><td>Web Design</td><td>Pune</td><td>asha@example.com</td><td>9876543210</td><td>5000</td>
+      </tr>
+      <tr>
+        <td>102</td><td>Ravi</td><td>Python</td><td>Delhi</td><td>ravi@example.com</td><td>9123456780</td><td>6000</td>
+      </tr>
+    </table>
+  </div>
+</body>
+</html>
