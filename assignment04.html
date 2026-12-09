@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Assignment 4 - Semantic and Non-Semantic Elements</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 10px; }
+    header, nav, main, section, article, aside, footer,
+    .header, .nav, .main, .section, .article, .aside, .footer { border: 2px solid #555; padding: 8px; margin: 6px 0; }
+    .row { display: flex; gap: 8px; }
+    .row > * { flex: 1; }
+    hr { margin: 30px 0; }
+  </style>
+</head>
+<body>
+  <h1>Part A: Layout using Semantic Tags</h1>
+  <header><h2>My Website (header)</h2></header>
+  <nav>nav: <a href="#">Home</a> | <a href="#">About</a> | <a href="#">Contact</a></nav>
+  <main>
+    <div class="row">
+      <section>
+        <h3>section</h3>
+        <article><h4>article</h4><p>An independent piece of content such as a blog post.</p></article>
+      </section>
+      <aside><h3>aside</h3><p>Side content such as links or ads.</p></aside>
+    </div>
+  </main>
+  <footer>footer: &copy; 2026 My Website</footer>
+
+  <hr>
+
+  <h1>Part B: Same Layout using div (non-semantic)</h1>
+  <div class="header"><h2>My Website (div)</h2></div>
+  <div class="nav">div: <a href="#">Home</a> | <a href="#">About</a> | <a href="#">Contact</a></div>
+  <div class="main">
+    <div class="row">
+      <div class="section">
+        <h3>div (section)</h3>
+        <div class="article"><h4>div (article)</h4><p>Looks the same, but the tag gives no meaning.</p></div>
+      </div>
+      <div class="aside"><h3>div (aside)</h3><p>Search engines and screen readers cannot tell its purpose.</p></div>
+    </div>
+  </div>
+  <div class="footer">div: &copy; 2026 My Website</div>
+</body>
+</html>
