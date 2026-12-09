@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Assignment 10 - Multimedia</title>
+  <style> iframe, video, img { max-width: 100%; } </style>
+</head>
+<body>
+  <h1>Multimedia on a Web Page</h1>
+
+  <h2>Image</h2>
+  <img src="images/campus.svg" alt="College campus illustration" width="320">
+
+  <h2>Video</h2>
+  <video width="400" controls poster="images/campus.svg">
+    <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+  <p><small>To use your own file, replace the src with e.g. <code>videos/sample.mp4</code>.</small></p>
+
+  <h2>Audio</h2>
+  <audio controls>
+    <source src="https://www.w3schools.com/html/horse.ogg" type="audio/ogg">
+    <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+
+  <h2>YouTube Video</h2>
+  <iframe width="420" height="236" src="https://www.youtube.com/embed/tgbNymZ7vqY"
+          title="YouTube video player" allowfullscreen></iframe>
+</body>
+</html>
