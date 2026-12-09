@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Assignment 16 - Select, Textarea and Buttons</title>
+  <style> form { width: 380px; } label { display: block; margin-top: 10px; } </style>
+</head>
+<body>
+  <h1>Feedback Form</h1>
+  <form>
+    <label for="course">Select Course:</label>
+    <select id="course" name="course">
+      <option value="">-- Choose --</option>
+      <option value="web">Web Designing</option>
+      <option value="python">Python</option>
+      <option value="java">Java</option>
+    </select>
+
+    <label for="skills">Skills (hold Ctrl to select many):</label>
+    <select id="skills" name="skills" multiple size="3">
+      <option>HTML</option>
+      <option>CSS</option>
+      <option>JavaScript</option>
+    </select>
+
+    <label for="msg">Your Feedback:</label>
+    <textarea id="msg" name="msg" rows="5" cols="40" placeholder="Write here..."></textarea>
+
+    <p>
+      <button type="submit">Submit</button>
+      <button type="reset">Reset</button>
+      <button type="button" onclick="alert('Normal button clicked!')">Click Me</button>
+    </p>
+  </form>
+</body>
+</html>
