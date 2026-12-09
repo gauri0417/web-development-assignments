@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Assignment 17 - Form Validation</title>
+  <style> form { width: 340px; } label { display: block; margin-top: 10px; } </style>
+</head>
+<body>
+  <h1>Validated Form</h1>
+  <form method="post" action="submit.php">
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name" required>
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" required>
+
+    <label for="mobile">Mobile (10 digits):</label>
+    <input type="text" id="mobile" name="mobile" pattern="[0-9]{10}"
+           title="Enter exactly 10 digits" required>
+
+    <label for="pwd">Password (minimum 6 characters):</label>
+    <input type="password" id="pwd" name="pwd" minlength="6" required>
+
+    <label for="age">Age (18 to 30):</label>
+    <input type="number" id="age" name="age" min="18" max="30" required>
+
+    <p><input type="submit" value="Submit"></p>
+  </form>
+  <!--
+    Test values:
+    - Empty fields  -> "Please fill out this field"
+    - Email "abc"   -> "Please include an '@' in the email address"
+    - Mobile 12345  -> "Enter exactly 10 digits"
+    - Password abcd -> minimum length message
+    - Age 35        -> "Value must be less than or equal to 30"
+    - All valid     -> POST request goes to submit.php
+  -->
+</body>
+</html>
